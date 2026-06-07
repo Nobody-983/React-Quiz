@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+button{
+    @apply border border-red-500 border-2 w-[20%]
+}
+input{
+    @apply border border-red-500 text-center border-2 mb-6 mr-6 w-[50%] mx-auto
+}
+.todo-body{
+    @apply mx-auto text-center
+}
+.top{
+    @apply  text-center mb-4 font-bold text-xl 
+
+}
+.todo-input{
+    @apply bg-blue-300 w-[90%] mx-auto flex gap-4 mb-4
+}
+.todo-text{
+    @apply ml-8 
+}
+.note-input{
+    @apply size-[70%] border border-red-500 border-2 mr-4 text-center 
+}
+.note{
+    @apply  text-center 
+}
+.note-text{
+    @apply size-[33%] border-red-500 border mt-[30%] ml-4 flex
+}
+.note-sec{
+    @apply flex
+}
